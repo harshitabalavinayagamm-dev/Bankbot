@@ -1,0 +1,7 @@
+EmployeeID,Officer,Department,Day,Time,Available
+E001,Ramesh Kumar,Home Loans,08-Dec-2026,10.00AM,Yes
+E002,Lakshmi Menon,Accounts,08-Dec-2026,11.00AM,No
+E003,Suresh Gupta,Credit Cards,09-Dec-2026,10.00AM,Yes
+E004,Kavya Rao,Customer Service,09-Dec-2026,2.00PM,Yes
+E005,Mohammed Irfan,Investments,10-Dec-2026,11.00AM,No
+E006,Deepa Krishnan,Fixed Deposits,10-Dec-2026,3.00PM,Yes
